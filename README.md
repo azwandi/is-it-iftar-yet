@@ -2,6 +2,8 @@
 
 A macOS menu bar app that shows a live countdown to Iftar (Maghrib) time for your location in Malaysia, using official JAKIM prayer time data.
 
+![IsItIftarYet screenshot](screenshot.png)
+
 ## Features
 
 - **Live countdown** — menu bar shows `🌙 Iftar in 2h 34m`, ticking down every second
